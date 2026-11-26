@@ -232,6 +232,7 @@ Paste [`SKILL.md`](SKILL.md) into the system prompt of any model; it has no agen
 
 ## Related
 
+- [suno-latin-producer](https://github.com/hablamusic/suno-latin-producer): the HablaMusic edition for Latin and Brazilian music and DJs: Spanish and Portuguese syllable counting and rhyme, reggaeton, dembow, cumbia, funk carioca and 15 more genres, DJ edits with instrumental intros, and a [free browser version](https://hablamusic.github.io/suno-latin-producer/).
 - [video-director](https://github.com/uniqaiapp/video-director): turn a one-line idea into a shot-by-shot prompt for AI video models (Kling, Veo, Sora and others), with camera, lighting and motion vocabulary.
 - [deslop-ru](https://github.com/uniqaiapp/deslop-ru): strip AI-sounding filler from Russian text: a skill plus a stdlib script that flags and rewrites the usual tells.
 - [token-diet](https://github.com/uniqaiapp/token-diet): cut prompt and context tokens without losing meaning: measurable rules, a stdlib estimator, and before/after examples.
