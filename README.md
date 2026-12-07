@@ -282,6 +282,8 @@ Issues and pull requests are welcome. Keep changes small and include a before/af
 
 Code and skill: [MIT](LICENSE) © UniqAI. The prompt libraries in `references/` are CC BY 4.0 (attribution: UniqAI, https://github.com/uniqaiapp/suno-producer); the [LICENSE](LICENSE) file says which paths fall under which.
 
+Which paths are MIT and which are CC BY 4.0: see [NOTICE](NOTICE).
+
 ---
 
 <div align="center">
